@@ -9,7 +9,8 @@ User_Inputs = db.Table(
     db.Column('crackingMode', db.String, nullable=False),
     db.Column('hashFile', db.String, nullable=False),
     db.Column('wordlistFile', db.String),
-    db.Column('hashType', server_default='crypt')
+    db.Column('hashType', server_default='crypt'),
+    db.Column('status', db.String, server_default='pending') #Enum of pending, progress and done
 )
 ```
 
